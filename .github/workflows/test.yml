@@ -21,12 +21,10 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - name: Setup pnpm
-        uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
-      - name: Setup Node
-        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+      - name: Setup Mise
+        uses: immich-app/devtools/actions/use-mise@e92a4508ccceb1df90266909c3d6a11346af1ca3 # use-mise-action-v3.2.5
         with:
-          node-version-file: '.nvmrc'
+          github_token: ${{ github.token }}
 
       - name: Run pnpm install
         run: pnpm install --frozen-lockfile
@@ -80,15 +78,11 @@ jobs:
               - 'apps/cloudflare-metrics/**'
               - '.github/workflows/test.yml'
 
-      - name: Setup pnpm
+      - name: Setup Mise
         if: steps.changes.outputs.cloudflare-metrics == 'true' || github.event_name != 'pull_request'
-        uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
-
-      - name: Setup Node
-        if: steps.changes.outputs.cloudflare-metrics == 'true' || github.event_name != 'pull_request'
-        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        uses: immich-app/devtools/actions/use-mise@e92a4508ccceb1df90266909c3d6a11346af1ca3 # use-mise-action-v3.2.5
         with:
-          node-version-file: '.nvmrc'
+          github_token: ${{ github.token }}
 
       - name: Run pnpm install
         if: steps.changes.outputs.cloudflare-metrics == 'true' || github.event_name != 'pull_request'
