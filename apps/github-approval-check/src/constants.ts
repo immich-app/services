@@ -21,6 +21,8 @@ export const REPO_BOT_APPROVERS: Record<string, Array<{ username: string; id: nu
   'immich-app/pokedex': [KRITIKA],
   'immich-app/geoshenanigans': [KRITIKA],
   'immich-app/futo-applications-platform': [KRITIKA],
+  'immich-app/data.immich.app': [KRITIKA],
+  'immich-app/walkrs': [KRITIKA],
 };
 
 export const CHECK_CONCLUSION = {
