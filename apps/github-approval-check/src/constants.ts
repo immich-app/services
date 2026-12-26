@@ -23,6 +23,7 @@ export const REPO_BOT_APPROVERS: Record<string, Array<{ username: string; id: nu
   'immich-app/futo-applications-platform': [KRITIKA],
   'immich-app/data.immich.app': [KRITIKA],
   'immich-app/walkrs': [KRITIKA],
+  'immich-app/justified-layout': [KRITIKA],
 };
 
 export const CHECK_CONCLUSION = {
