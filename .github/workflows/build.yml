@@ -22,7 +22,7 @@ jobs:
         with:
           persist-credentials: false
       - name: Setup Mise
-        uses: immich-app/devtools/actions/use-mise@e92a4508ccceb1df90266909c3d6a11346af1ca3 # use-mise-action-v3.2.5
+        uses: immich-app/devtools/actions/use-mise@629baec27565830046eb5b8ae70fbed4724ee3f5 # use-mise-action-v3.2.6
         with:
           github_token: ${{ github.token }}
       - name: Run pnpm install
@@ -72,7 +72,7 @@ jobs:
           permission-pull-requests: write
 
       - name: Setup Mise
-        uses: immich-app/devtools/actions/use-mise@e92a4508ccceb1df90266909c3d6a11346af1ca3 # use-mise-action-v3.2.5
+        uses: immich-app/devtools/actions/use-mise@629baec27565830046eb5b8ae70fbed4724ee3f5 # use-mise-action-v3.2.6
         with:
           github_token: ${{ steps.token.outputs.token }}
 
@@ -148,7 +148,7 @@ jobs:
           permission-contents: read
 
       - name: Setup Mise
-        uses: immich-app/devtools/actions/use-mise@e92a4508ccceb1df90266909c3d6a11346af1ca3 # use-mise-action-v3.2.5
+        uses: immich-app/devtools/actions/use-mise@629baec27565830046eb5b8ae70fbed4724ee3f5 # use-mise-action-v3.2.6
         with:
           github_token: ${{ steps.token.outputs.token }}
 
